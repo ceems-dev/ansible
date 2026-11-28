@@ -29,7 +29,7 @@ jobs:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0  # v7.0.0
 
       - name: Lint collection
-        uses: ansible/ansible-lint@b74fb6f73d234bf92672372cb1c10768e4018d16  # v26.11.0
+        uses: ansible/ansible-lint@b5609548ec49df35aabb89b6cb71de8f398cd195  # v26.11.1
 
   arguments-spec-lint:
     runs-on: ubuntu-latest
