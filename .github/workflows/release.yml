@@ -55,6 +55,8 @@ jobs:
         uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.ref }}
+          # Since checkout v7, we have to explicitly allow unsafe use.
+          allow-unsafe-pr-checkout: true
 
       - name: Publish release
         id: release-publish
